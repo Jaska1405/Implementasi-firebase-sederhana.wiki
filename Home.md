@@ -127,7 +127,7 @@ Activity Diagram.jpg
 ![](RackMultipart20211006-4-1ukaww2_html_b8776a9906b65629.jpg)
 
   1. _ **Activity Diagram** _
-Class Diagram.jpg
+https://github.com/Jaska1405/Implementasi-firebase-sederhana/blob/0dbb5cf6620e9cece6b5bd0f0d29356e901c3d0c/Class%20Diagram.jpg
 
 ![](RackMultipart20211006-4-1ukaww2_html_703774a06aa21e85.jpg)
 

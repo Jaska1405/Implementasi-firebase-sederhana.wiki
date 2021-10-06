@@ -16,49 +16,6 @@
  |
  |
 
-**Table of Content**
-
-[Template Version history](about:blank)[1](about:blank)
-
-[Content version history](about:blank)[2](about:blank)
-
-[Table of Content](about:blank)[3](about:blank)
-
-[1Introduction](about:blank)[4](about:blank)
-
-[2Technical Overview](about:blank)[4](about:blank)
-
-[2.1Target System Requirements](about:blank)[4](about:blank)
-
-[2.2Tools Used](about:blank)[4](about:blank)
-
-[2.3Engines &amp; Middleware](about:blank)[5](about:blank)
-
-[2.4File Format](about:blank)[5](about:blank)
-
-[2.5Technical Code](about:blank)[5](about:blank)
-
-[3Technical Feature](about:blank)[5](about:blank)
-
-[3.1Feature A](about:blank)[5](about:blank)
-
-[3.2Feature B](about:blank)[6](about:blank)
-
-[4Technical Design](about:blank)[6](about:blank)
-
-[4.1System Architecture](about:blank)[6](about:blank)
-
-[4.2Class Diagram](about:blank)[7](about:blank)
-
-[4.3Database Diagram](about:blank)[8](about:blank)
-
-[5Administrative Data](about:blank)[8](about:blank)
-
-[5.1Other](about:blank)[8](about:blank)
-
-[6Reusable Codes](about:blank)[8](about:blank)
-
-[7Other Notes](about:blank)[9](about:blank)
 
 ￼
 
@@ -165,10 +122,12 @@ Meng-Implementasikan menggunakan firebase karena tidak ada solusi lainnya
 
 1. **Technical Design**
   1. _ **Class Diagram** _
+Activity Diagram.jpg
 
 ![](RackMultipart20211006-4-1ukaww2_html_b8776a9906b65629.jpg)
 
   1. _ **Activity Diagram** _
+Class Diagram.jpg
 
 ![](RackMultipart20211006-4-1ukaww2_html_703774a06aa21e85.jpg)
 

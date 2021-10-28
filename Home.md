@@ -36,13 +36,13 @@ Pada game ini akan diimplementasikan fitur-fitur berikut :
 - Membuat penyimpanan cloud dan local untuk pemain.
 
 # 2. **Technical Overview**
-  2.1 _ **Target System Requirements** _
+ # 2.1 _ **Target System Requirements** _
 
 **Platform/OS** : Android 4.1 API level 16
 
 **RAM** : 512MB
 
-  2.2 _ **Tools Used** _
+ # 2.2 _ **Tools Used** _
 
 | **Users** | **Tool** | **Use** |
 | --- | --- | --- |
@@ -51,18 +51,18 @@ Pada game ini akan diimplementasikan fitur-fitur berikut :
 | **Prog** | SDK | **-** |
 | **Prog** | Firebase | **-** |
 
-  2.3 _ **Engines &amp; Middleware** _
+ # 2.3 _ **Engines &amp; Middleware** _
 
 Game ini akan dibuat dengan menggunakan Unity 2D game engine. Database game ini menggunakan Firebase.
 
-  2.4 _ **File Format** _
+ # 2.4 _ **File Format** _
 
 |  |  |  |
 | --- | --- | --- |
 | **Assets** | .png | Image used in game |
 | **Code Scripts** | .cs | Game scipts |
 
-  2.5 _ **Technical Code** _
+ # 2.5 _ **Technical Code** _
 
      Technical specification
 

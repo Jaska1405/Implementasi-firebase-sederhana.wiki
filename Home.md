@@ -139,11 +139,11 @@ Meng-Implementasikan menggunakan firebase karena tidak ada solusi lainnya
 
 # 6. **Reusable Codes**
 
-- cs , Digunakan  untuk mengatur resource button, image, deskripsi, upgrade cost, dan unlock cost.
-- cs , Digunakan untuk mengatur resource parent gold info , gold icon , resource prefab , dan resource config
-- TapText,cs , Digunakan untuk menampilkan teks ketika pemain meng-tap pada icon coin , sebagai tanda pemain mendapatkan gold
-- cs , Digunakan untuk memunculkan Achievement .
-- cs , Digunakan untuk menganalisa pemain sedang online atau offline
+- GameManager.cs , Digunakan  untuk mengatur resource button, image, deskripsi, upgrade cost, dan unlock cost.
+- ResourceController.cs , Digunakan untuk mengatur resource parent gold info , gold icon , resource prefab , dan resource config
+- TapText.cs , Digunakan untuk menampilkan teks ketika pemain meng-tap pada icon coin , sebagai tanda pemain mendapatkan gold
+- AchievementController.cs , Digunakan untuk memunculkan Achievement .
+- AnalysisManager.cs , Digunakan untuk menganalisa pemain sedang online atau offline
 
 # 7. **Other Notes**
 

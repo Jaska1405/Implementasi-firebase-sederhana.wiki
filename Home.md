@@ -18,7 +18,43 @@
 
 
 # **Table Of Content**
-1.Introduction
+**1. Introduction**
+
+**2. Tecnical Overview**
+
+1. ***Target System Requitment***
+
+2. ***Tools Used***
+
+3. ***Enggine & Middleware***
+
+4. ***File Format***
+
+5. ***Tecnical Code***
+
+**3. Tecnical Future**
+
+1. ***Tapping for collect***
+
+2. ***Unlock resource***
+
+3. ***Save data from local***
+
+4. ***Save data from cloud***
+
+**4. Tecnical Design**
+
+1. ***Class Diagram***
+
+2. ***Activity Diagram***
+
+**5. Administrative Data**
+
+1. ***Other***
+
+**6. Reusable Code**
+
+**7. Other Note**
 
 # 1. **Introduction**
 

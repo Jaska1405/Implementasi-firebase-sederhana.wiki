@@ -163,7 +163,7 @@ Meng-Implementasikan menggunakan firebase karena tidak ada solusi lainnya
 
  ## 4.2 _ **Activity Diagram** _
 
-![](https://github.com/Jaska1405/Implementasi-firebase-sederhana/blob/0dbb5cf6620e9cece6b5bd0f0d29356e901c3d0c/Activity%20Diagram.jpg)
+![](https://github.com/Jaska1405/Implementasi-firebase-sederhana/blob/7f3e92ea6f655b759edb7090d1f4169da723c316/activity.drawio.png)
 
 # 5. **Administrative Data**
  ## 5.1 _ **Other** _

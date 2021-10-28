@@ -65,7 +65,7 @@ Game ini akan dibuat dengan menggunakan Unity 2D game engine. Database game ini 
 
   2.5 _ **Technical Code** _
 
-     **Technical specification**
+     Technical specification
 
 | **Type** | **Description** |
 | --- | --- |

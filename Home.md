@@ -57,7 +57,6 @@ Game ini akan dibuat dengan menggunakan Unity 2D game engine. Database game ini 
 
   2.4 _ **File Format** _
 
-|
  | **ion** | **Description** |
 | --- | --- | --- |
 | **Assets** | .png | Image used in game |

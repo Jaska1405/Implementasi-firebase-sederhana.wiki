@@ -19,7 +19,7 @@
 
 ￼
 
-1. **Introduction**
+# 1. **Introduction**
 
 Incremental Game adalah sebuah permainan collect gold dengan melakukan clicker atau tap-tap pada layar untuk memainkan gamenya. Gameplaynya sangat mudah dan sederhana , karena game nya bersifat casual maka game ini sangat cocok untuk membuang waktu.
 

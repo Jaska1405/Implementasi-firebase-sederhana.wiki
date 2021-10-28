@@ -23,11 +23,11 @@
 
 Incremental Game adalah sebuah permainan collect gold dengan melakukan clicker atau tap-tap pada layar untuk memainkan gamenya. Gameplaynya sangat mudah dan sederhana , karena game nya bersifat casual maka game ini sangat cocok untuk membuang waktu.
 
-  1. _ **Purpose &amp; Objective** _
+  1.1 _ **Purpose &amp; Objective** _
 
 _Incremental game_ merupakan game casual yang dapat dilakukan disela sela kegiatan pemainnya. Game ini menargetkan pemain agar selalu melakukan tap-tap ataupun click untuk mendapatkan gold sebanyak-banyaknya. Hal itu dilakukan untuk mengupgrade dan membuka achievement pada game.
 
-  1. _ **Project Scope** _
+  1.2 _ **Project Scope** _
 
 Pada game ini akan diimplementasikan fitur-fitur berikut :
 

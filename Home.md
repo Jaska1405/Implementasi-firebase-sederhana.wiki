@@ -64,7 +64,8 @@ Game ini akan dibuat dengan menggunakan Unity 2D game engine. Database game ini 
 | **Code Scripts** | .cs | Game scipts |
 
   2.5 _ **Technical Code** _
-    1. **Technical specification**
+
+     **Technical specification**
 
 | **Type** | **Description** |
 | --- | --- |
